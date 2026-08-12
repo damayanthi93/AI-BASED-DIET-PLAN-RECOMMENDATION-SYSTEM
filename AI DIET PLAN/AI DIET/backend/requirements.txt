@@ -6,3 +6,4 @@ langchain-core
 flask-sqlalchemy
 flask-bcrypt
 flask-jwt-extended
+gunicorn
